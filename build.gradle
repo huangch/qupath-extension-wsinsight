@@ -13,7 +13,7 @@ ext.qupathVersion = gradle.ext.has('qupathVersion')
 
 base {
     description = 'QuPath extension providing a GUI wrapper around the WSInsight Docker image'
-    version = '0.1.0'
+    version = '1.0.0'
     group = 'io.github.qupath'
 }
 
