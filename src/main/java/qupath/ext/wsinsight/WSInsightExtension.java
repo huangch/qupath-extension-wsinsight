@@ -138,7 +138,7 @@ public class WSInsightExtension implements QuPathExtension, GitHubProject {
         prefs.addPropertyPreference(s.experimentalProperty(), Boolean.class,
                 "Enable experimental features", "wsinsight",
                 "When enabled, WSINSIGHT_EXPERIMENTAL=1 is set inside the container, "
-                        + "unhiding experimental subcommands (hplot, hplot-finalize, niche, "
+                        + "unhiding experimental subcommands (hplot, hplot-finalize, icpp, niche, "
                         + "niche-profile, ecomp, tcomp, agg, import) and the --hplot / --niche "
                         + "flags on run.");
         prefs.addPropertyPreference(s.gpusDetectedProperty(), String.class,
@@ -178,7 +178,7 @@ public class WSInsightExtension implements QuPathExtension, GitHubProject {
      * unknown subcommand.
      */
     private static final java.util.Set<String> EXPERIMENTAL_COMMANDS = java.util.Set.of(
-            "hplot", "hplot-finalize", "niche", "niche-profile",
+            "hplot", "hplot-finalize", "icpp", "niche", "niche-profile",
             "ecomp", "tcomp", "agg", "import");
 
     private void addMenuItems(QuPathGUI qupath) {
@@ -277,6 +277,7 @@ public class WSInsightExtension implements QuPathExtension, GitHubProject {
             java.util.Map.entry("import",         "Import spatial transcriptomics\u2026"),
             java.util.Map.entry("hplot",          "H-Plot analysis\u2026"),
             java.util.Map.entry("hplot-finalize", "H-Plot finalize\u2026"),
+            java.util.Map.entry("icpp",           "Inferred cellular paths\u2026"),
             java.util.Map.entry("export",         "Export results\u2026"));
 
     private static String labelFor(String commandName) {

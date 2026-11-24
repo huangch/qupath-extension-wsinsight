@@ -27,7 +27,7 @@ compileTestJava.options.encoding = 'UTF-8'
 
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(25)
+        languageVersion = JavaLanguageVersion.of(providers.gradleProperty('javaVersion').getOrElse('25').toInteger())
     }
     withSourcesJar()
     withJavadocJar()

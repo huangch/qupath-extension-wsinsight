@@ -8,7 +8,7 @@ pluginManagement {
 rootProject.name = 'qupath-extension-wsinsight'
 
 // QuPath version pinned for v0.1 of the WSInsight QuPath extension.
-gradle.ext.qupathVersion = '0.7.0'
+gradle.ext.qupathVersion = providers.gradleProperty('qupathVersion').getOrElse('0.7.0')
 
 dependencyResolutionManagement {
     repositories {
